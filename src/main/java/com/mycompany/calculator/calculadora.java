@@ -50,118 +50,153 @@ public class calculadora extends javax.swing.JFrame {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
-        Pantalla.setBackground(new java.awt.Color(255, 255, 255));
+        jPanel1.setBackground(new java.awt.Color(102, 102, 102));
+        jPanel1.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
+
+        Pantalla.setBackground(new java.awt.Color(204, 204, 204));
         Pantalla.setHorizontalAlignment(javax.swing.SwingConstants.RIGHT);
         Pantalla.setText("0");
-        Pantalla.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 2));
+        Pantalla.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Pantalla.setOpaque(true);
 
+        Borrar.setBackground(new java.awt.Color(153, 153, 153));
         Borrar.setText("C");
+        Borrar.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Borrar.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 BorrarActionPerformed(evt);
             }
         });
 
+        Division.setBackground(new java.awt.Color(153, 153, 153));
         Division.setText("/");
+        Division.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Division.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 DivisionActionPerformed(evt);
             }
         });
 
+        Multiplicacion.setBackground(new java.awt.Color(153, 153, 153));
         Multiplicacion.setText("X");
+        Multiplicacion.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Multiplicacion.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 MultiplicacionActionPerformed(evt);
             }
         });
 
+        Resta.setBackground(new java.awt.Color(153, 153, 153));
         Resta.setText("-");
+        Resta.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Resta.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 RestaActionPerformed(evt);
             }
         });
 
+        Siete.setBackground(new java.awt.Color(153, 153, 153));
         Siete.setText("7");
+        Siete.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Siete.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 SieteActionPerformed(evt);
             }
         });
 
+        Ocho.setBackground(new java.awt.Color(153, 153, 153));
         Ocho.setText("8");
+        Ocho.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Ocho.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 OchoActionPerformed(evt);
             }
         });
 
+        Nueve.setBackground(new java.awt.Color(153, 153, 153));
         Nueve.setText("9");
+        Nueve.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Nueve.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 NueveActionPerformed(evt);
             }
         });
 
+        Suma.setBackground(new java.awt.Color(153, 153, 153));
         Suma.setText("+");
+        Suma.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Suma.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 SumaActionPerformed(evt);
             }
         });
 
+        Cuatro.setBackground(new java.awt.Color(153, 153, 153));
         Cuatro.setText("4");
+        Cuatro.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Cuatro.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 CuatroActionPerformed(evt);
             }
         });
 
+        Cinco.setBackground(new java.awt.Color(153, 153, 153));
         Cinco.setText("5");
+        Cinco.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Cinco.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 CincoActionPerformed(evt);
             }
         });
 
+        Seis.setBackground(new java.awt.Color(153, 153, 153));
         Seis.setText("6");
+        Seis.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Seis.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 SeisActionPerformed(evt);
             }
         });
 
+        Uno.setBackground(new java.awt.Color(153, 153, 153));
         Uno.setText("1");
+        Uno.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Uno.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 UnoActionPerformed(evt);
             }
         });
 
+        Dos.setBackground(new java.awt.Color(153, 153, 153));
         Dos.setText("2");
+        Dos.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Dos.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 DosActionPerformed(evt);
             }
         });
 
+        Tres.setBackground(new java.awt.Color(153, 153, 153));
         Tres.setText("3");
+        Tres.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Tres.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 TresActionPerformed(evt);
             }
         });
 
+        Resultado.setBackground(new java.awt.Color(153, 153, 153));
         Resultado.setText("=");
+        Resultado.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Resultado.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 ResultadoActionPerformed(evt);
             }
         });
 
+        Cero.setBackground(new java.awt.Color(153, 153, 153));
         Cero.setText("0");
+        Cero.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0), 3));
         Cero.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 CeroActionPerformed(evt);
@@ -213,7 +248,7 @@ public class calculadora extends javax.swing.JFrame {
                             .addComponent(Cero, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                         .addComponent(Resultado, javax.swing.GroupLayout.PREFERRED_SIZE, 45, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addContainerGap(32, Short.MAX_VALUE))
+                .addContainerGap(26, Short.MAX_VALUE))
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -249,7 +284,7 @@ public class calculadora extends javax.swing.JFrame {
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(Cero, javax.swing.GroupLayout.PREFERRED_SIZE, 46, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addComponent(Resultado, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-                .addContainerGap(46, Short.MAX_VALUE))
+                .addContainerGap(40, Short.MAX_VALUE))
         );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
